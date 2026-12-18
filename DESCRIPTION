@@ -9,7 +9,7 @@ Authors@R: c(
     )
 Description: Provides data standard for peekbank.
 Depends: R (>= 4.0.0)
-License: GPL-3
+License: MIT + file LICENSE
 URL: http://github.com/langcog/peekds
 BugReports: http://github.com/langcog/peekds/issues
 Encoding: UTF-8
